@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f1e8">
+    <meta name="description" content="Discover India's traditional crafts and connect directly with verified artisans.">
+    <title>Karigar — India's craft directory</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <a class="brand" href="#/home" aria-label="Karigar home">
+        <span class="brand-mark" aria-hidden="true">क</span>
+        <span>karigar<span class="brand-period">.</span><small>INDIA'S CRAFT DIRECTORY</small></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <a href="#/directory">Artisans</a>
+        <a href="#/crafts">Crafts</a>
+        <a href="#/regions">Regions</a>
+        <a href="#/about">Our approach</a>
+        <a class="nav-admin" href="#/admin">Admin <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+    <main id="main" tabindex="-1"></main>
+    <footer class="site-footer">
+      <div class="footer-top">
+        <a class="brand brand-footer" href="#/home">
+          <span class="brand-mark" aria-hidden="true">क</span>
+          <span>karigar<span class="brand-period">.</span><small>A DIRECTORY, NOT A MARKETPLACE</small></span>
+        </a>
+        <p>Made to make the hands behind India's heritage easier to find.</p>
+        <a class="footer-link" href="#/about">How we verify <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Karigar Directory</span>
+        <span>Craft knowledge belongs to its communities.</span>
+        <a href="#/admin">Content administration</a>
+      </div>
+    </footer>
+    <div class="toast" role="status" aria-live="polite"></div>
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
